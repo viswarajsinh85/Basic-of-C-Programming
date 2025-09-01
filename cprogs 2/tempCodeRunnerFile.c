@@ -1,0 +1,1 @@
+printf("the sum of digits:%d",sum);
